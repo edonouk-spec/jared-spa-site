@@ -21,6 +21,7 @@ test("the public homepage uses the supplied logo and links to Jared Spa", () => 
 test("the page follows the logo palette and labels unverified details", () => {
   assert.match(html, /prestations, tarifs, adresse et horaires n’ont pas pu être confirmés/);
   assert.match(css, /--spa-olive:\s*#e40063/);
+  assert.match(css, /--display:\s*"Manrope", "Segoe UI", Arial, sans-serif/);
   assert.match(css, /@media \(max-width: 800px\)[\s\S]*?\.spa-hero/);
   assert.match(html, /<details class="spa-mobile-menu">/);
 });

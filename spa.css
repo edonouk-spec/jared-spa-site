@@ -1,4 +1,6 @@
 .spa-site {
+  --sans: "DM Sans", "Segoe UI", Arial, sans-serif;
+  --display: "Manrope", "Segoe UI", Arial, sans-serif;
   --spa-ink: #171316;
   --spa-forest: #171316;
   --spa-olive: #e40063;

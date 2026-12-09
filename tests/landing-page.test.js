@@ -10,6 +10,7 @@ const logo = path.join(__dirname, "..", "assets", "jared-spa-logo.png");
 test("the public homepage uses the supplied logo and links to Jared Spa", () => {
   assert.match(html, /<html lang="fr">/);
   assert.match(html, /<title>Jared Spa/);
+  assert.match(html, /href="spa\.css\?v=9194908"/);
   assert.match(html, /Le refuge pour une/);
   assert.match(html, /src="assets\/jared-spa-logo\.png" alt="Jared Spa"/);
   assert.equal(fs.existsSync(logo), true);

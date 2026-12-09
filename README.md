@@ -1,6 +1,6 @@
 # Jared Spa
 
-A small, responsive French-language landing page for the Jared Spa Facebook page.
+A responsive French-language landing page shaped around the supplied Jared Spa logo (black, white, and fuchsia).
 
 ## Run locally
 
@@ -20,4 +20,4 @@ Requires Node.js 24 or newer:
 npm test
 ```
 
-The page links to Facebook and Messenger. Services, prices, address, and opening hours are intentionally omitted until Jared Spa confirms them.
+The site links to Facebook and WhatsApp. The WhatsApp button displays `0173027272` and uses the international +225 link. Services, prices, address, and opening hours remain omitted until Jared Spa confirms them.
